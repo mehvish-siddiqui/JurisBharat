@@ -1,6 +1,6 @@
 # JurisBharat
 
-### Small Legal Case Management And Client Coordination Platform
+## Small Legal Case Management And Client Coordination Platform
 
 ## Project Overview
 JurisBharat is a web-based legal management platform designed to help advocates and law firms manage cases, hearing schedules, client communication and legal documents through a single dashboard.
